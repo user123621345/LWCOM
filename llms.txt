@@ -1,0 +1,11 @@
+# larpzwallet.com
+
+> larpzwallet.com is owned by Larpz Wallet. Since December 15, 2026 it serves one static notice page. It hosts no app, no sign-in, no forms, no downloads and no payments, and it never asks for a recovery phrase, a private key or a wallet connection.
+
+## Pages
+
+- [Domain notice](https://larpzwallet.com/): who owns the domain, what it does today, and how to reach the owner
+
+## Contact
+
+- abuse@larpzwallet.com, also published in https://larpzwallet.com/.well-known/security.txt
