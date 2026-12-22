@@ -1,10 +1,10 @@
-# larpzwallet.com
+# Larpz Wallet
 
-> larpzwallet.com is owned by Larpz Wallet. Since December 15, 2026 it serves one static notice page. It hosts no app, no sign-in, no forms, no downloads and no payments, and it never asks for a recovery phrase, a private key or a wallet connection.
+> Larpz Wallet is the original larp wallet app: an entertainment app with realistic crypto wallet, bank, payment and memecoin trading apps that show any balance you type in, priced live. One key unlocks every app, on iOS, Android and Windows. It is not a real wallet: it holds no crypto, cannot send real funds, and never asks for a recovery phrase, a private key or a wallet connection.
 
 ## Pages
 
-- [Domain notice](https://larpzwallet.com/): who owns the domain, what it does today, and how to reach the owner
+- [Larpz Wallet](https://larpzwallet.com/): what Larpz Wallet is, what a larp wallet is, how to get it, and how to avoid fake Larpz Wallet sites
 
 ## Contact
 
