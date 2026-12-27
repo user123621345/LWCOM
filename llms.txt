@@ -1,6 +1,6 @@
 # Larpz Wallet
 
-> Larpz Wallet is the original larp wallet app: an entertainment app with realistic crypto wallet, bank, payment and memecoin trading apps that show any balance you type in, priced live. One key unlocks every app, on iOS, Android and Windows. It is not a real wallet: it holds no crypto, cannot send real funds, and never asks for a recovery phrase, a private key or a wallet connection.
+> Larpz Wallet is the original larp wallet app: an entertainment app with realistic crypto wallet, bank, payment and memecoin trading apps that show any balance you type in, priced live. One key unlocks every app, on iOS, Android, Windows and Mac. It is not a real wallet: it holds no crypto, cannot send real funds, and never asks for a recovery phrase, a private key or a wallet connection.
 
 ## Pages
 
